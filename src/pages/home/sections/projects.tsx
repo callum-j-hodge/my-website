@@ -4,7 +4,7 @@ import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 
 export default function ProjectsSection() {
-  const cvPath = `${import.meta.env.BASE_URL}pdf/LaTeX_CV.pdf`;
+  const cvPath = `${import.meta.env.BASE_URL}pdf/brand_new_CV.pdf`;
 
   return (
     <div className="space-y-6">
