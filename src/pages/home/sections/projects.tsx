@@ -27,7 +27,7 @@ export default function ProjectsSection() {
 
         {/* Download button */}
         <Button asChild variant="outline" size="sm" className="gap-2">
-          <a href={cvPath} download="LaTeX_CV.pdf">
+          <a href={cvPath} download="brand_new_CV.pdf">
             <FaDownload className="w-4 h-4" />
             Download CV
           </a>
